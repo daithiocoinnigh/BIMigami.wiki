@@ -2,7 +2,8 @@
 
 ## Database Goals
 
-* single database for Building Information Technology
+* single database for Building Information Technology\
+* High capacity interaction and millions of rows, thousands of columns
 * complete web based access
 * asynchronous editing of individual elements
 * hierarchy of permissions with time based permissions
